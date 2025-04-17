@@ -1,6 +1,6 @@
 Chemicloud is not just another web hosting provider with promising hosting features, it is much more than that. I am here with the ChemiCloud review covering its features and pricing. Let’s go ahead!There is no doubt that businesses require a great and functional website as the foundation to become successful. In order to make the online project successful, websites can be helpful in boosting the business.One needs to opt for the hosting service that offers quick service, uptime and speed.
 
-[![Chemicloud review box](https://raw.githubusercontent.com/vashishthakapoor/website-migrate/refs/heads/main/review/chemicloud/media/chemicloud-review-box.png)](https://vashishthakapoor.com/recommend/chemicloud)
+[![Chemicloud review box](https://raw.githubusercontent.com/vashishthakapoor/website-migrate/refs/heads/main/review/chemicloud/media/chemicloud-review-box-lg.png)](https://vashishthakapoor.com/recommend/chemicloud)
 
 If you are in search of a reliable service for web hosting, which can be helpful in scaling the business website or blog faster than the competitors, here is something for you.
 
